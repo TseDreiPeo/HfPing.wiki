@@ -1,2 +1,2 @@
 * Solution "TheFirstSollution"
-  * Project "APureUwpApp"
+  * Project ["APureUwpApp"](APureUwpApp)
