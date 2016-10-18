@@ -1,0 +1,2 @@
+* Solution "TheFirstSollution"
+  * Project "APureUwpApp"
